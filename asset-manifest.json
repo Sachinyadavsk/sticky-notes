@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sticky-notes/static/css/main.fa3c3877.css",
+    "main.js": "/sticky-notes/static/js/main.121fde45.js",
+    "index.html": "/sticky-notes/index.html",
+    "main.fa3c3877.css.map": "/sticky-notes/static/css/main.fa3c3877.css.map",
+    "main.121fde45.js.map": "/sticky-notes/static/js/main.121fde45.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fa3c3877.css",
+    "static/js/main.121fde45.js"
+  ]
+}
